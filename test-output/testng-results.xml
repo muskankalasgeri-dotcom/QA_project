@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-01T12:20:46 IST" name="Suite" finished-at="2025-08-01T12:23:06 IST" duration-ms="139819">
+    <groups>
+    </groups>
+    <test started-at="2025-08-01T12:20:46 IST" name="Test" finished-at="2025-08-01T12:23:06 IST" duration-ms="139819">
+      <class name="tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:20:47 IST" name="setup" finished-at="2025-08-01T12:21:07 IST" duration-ms="19874" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="ValidatePageElements()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:21:07 IST" name="ValidatePageElements" finished-at="2025-08-01T12:21:08 IST" duration-ms="919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidatePageElements -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:21:08 IST" name="teardown" finished-at="2025-08-01T12:21:09 IST" duration-ms="1370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:21:09 IST" name="setup" finished-at="2025-08-01T12:21:22 IST" duration-ms="13286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testPasswordMaskedbutton()[pri:1, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:21:22 IST" name="testPasswordMaskedbutton" finished-at="2025-08-01T12:21:27 IST" duration-ms="4718" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPasswordMaskedbutton -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:21:27 IST" name="teardown" finished-at="2025-08-01T12:21:28 IST" duration-ms="1193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:21:28 IST" name="setup" finished-at="2025-08-01T12:21:42 IST" duration-ms="13790" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testInvalidLoginShowErrorMsg(java.lang.String,java.lang.String)[pri:2, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:21:42 IST" name="testInvalidLoginShowErrorMsg" data-provider="loginCredentials" finished-at="2025-08-01T12:21:49 IST" duration-ms="7052" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrong@user.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[user1234]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLoginShowErrorMsg -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:21:49 IST" name="teardown" finished-at="2025-08-01T12:21:51 IST" duration-ms="1447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:21:51 IST" name="setup" finished-at="2025-08-01T12:22:02 IST" duration-ms="11295" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testInvalidLoginShowErrorMsg(java.lang.String,java.lang.String)[pri:2, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:22:02 IST" name="testInvalidLoginShowErrorMsg" data-provider="loginCredentials" finished-at="2025-08-01T12:22:09 IST" duration-ms="7053" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[test@user.com]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLoginShowErrorMsg -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:22:09 IST" name="teardown" finished-at="2025-08-01T12:22:10 IST" duration-ms="1244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:22:10 IST" name="setup" finished-at="2025-08-01T12:22:22 IST" duration-ms="12109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testInvalidLoginShowErrorMsg(java.lang.String,java.lang.String)[pri:2, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:22:22 IST" name="testInvalidLoginShowErrorMsg" data-provider="loginCredentials" finished-at="2025-08-01T12:22:29 IST" duration-ms="6322" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[user1234]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLoginShowErrorMsg -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:22:29 IST" name="teardown" finished-at="2025-08-01T12:22:30 IST" duration-ms="1215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:22:30 IST" name="setup" finished-at="2025-08-01T12:22:41 IST" duration-ms="11189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testInvalidLoginShowErrorMsg(java.lang.String,java.lang.String)[pri:2, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:22:41 IST" name="testInvalidLoginShowErrorMsg" data-provider="loginCredentials" finished-at="2025-08-01T12:22:47 IST" duration-ms="6044" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testInvalidLoginShowErrorMsg -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:22:47 IST" name="teardown" finished-at="2025-08-01T12:22:48 IST" duration-ms="1224" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:22:48 IST" name="setup" finished-at="2025-08-01T12:23:02 IST" duration-ms="13438" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testLoginButtonDisabledWhenFieldsAreEmpty()[pri:3, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:23:02 IST" name="testLoginButtonDisabledWhenFieldsAreEmpty" finished-at="2025-08-01T12:23:05 IST" duration-ms="3093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLoginButtonDisabledWhenFieldsAreEmpty -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:tests.LoginTest@1ed4ae0f]" started-at="2025-08-01T12:23:05 IST" name="teardown" finished-at="2025-08-01T12:23:06 IST" duration-ms="1382" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- tests.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
